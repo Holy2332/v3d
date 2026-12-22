@@ -95,7 +95,7 @@ refused publish-faults: 1 fault a player would see: b floats 0.75 from a along -
 | `docs/v3d-manifest-example.json` | un vrai `manifest.json` produit par `publish` |
 | `docs/v3d-publish-session.txt` | une session complète : new → run → publish |
 | `docs/v3d-wsl.md` | mode d'emploi WSL : options, cycle, Claude Code |
-| `docs/FICHE-VIBESTARTER.md` | l'ensemble de la reconnaissance VibeStarter |
+| `docs/FICHE-VIBESTARTER.md` | la fiche d'ensemble VibeStarter |
 
 ---
 
@@ -121,13 +121,3 @@ Quelques verbes : `add`, `cut`, `separate`, `weld`, `move`, `rot`, `scale`, `pai
 
 Unités : studs, Y vers le haut, -Z devant, degrés, repère monde.
 
----
-
-## Origine et licence
-
-`v3d` est un outil **propriétaire** de VibeStarter. Son code source n'est pas publié.
-Le binaire de ce dépôt provient de l'image invitée `vibestarter-guest.squashfs`
-de VibeStarter 4.7.3 (version 0.1.0, commit 2c6aef84).
-
-Il est déposé ici pour **archivage et usage personnel**. Tous les droits sur v3d
-appartiennent à leurs auteurs.

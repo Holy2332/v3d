@@ -1,6 +1,6 @@
 # VibeStarter 4.7.3 — fiche de ce qu'on a et de ce qu'on n'a pas
 
-État au 19/12/2026. Reconnaissance statique + VM lancée à la main.
+État au 19/12/2026.
 Aucune session VibeStarter : tout ce qui est écrit ici a été obtenu sans compte.
 
 ---
@@ -74,7 +74,7 @@ Ce que `publish` produit : `manifest.json` + `meshes/<sha256>.glb` + `textures/<
 | Le mécanisme du dépôt | `[deposit] agent`, `server_key`, index `vibestarter.deposit.json` |
 | Les 22 noms exacts | `roblox-ui`, `roblox-motion`, `roblox-mapping`, `roblox-analytics`, `roblox-asset-reuse`, `v3d-modeling`… |
 
-### 7. Le reverse du binaire hôte
+### 7. Le binaire hôte
 
 | Élément | Détail |
 |---|---|
